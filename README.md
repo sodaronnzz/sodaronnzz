@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+![image alt] (https://github.com/doctorsweetieplease/sodaronnzz/blob/2b108188a202731076c46b7d917c124c3521a126/me%20and%20she.jpg)
 <!--
 **sodaronnzz/sodaronnzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
